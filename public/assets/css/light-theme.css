@@ -1,0 +1,197 @@
+/*--------------------------------------------------------------
+# LIGHT THEME — Dedicated overrides
+# Applied on top of custom.css when data-theme="light"
+--------------------------------------------------------------*/
+
+/* ── Body background — soft lavender gradient ────────────── */
+[data-theme="light"] body {
+  background: linear-gradient(160deg, #f8f7ff 0%, #ede9fe 50%, #fdf2f8 100%) !important;
+  background-attachment: fixed !important;
+}
+
+[data-theme="light"] main.main,
+[data-theme="light"] section,
+[data-theme="light"] .section {
+  background: transparent !important;
+}
+
+/* Alternating section tints */
+[data-theme="light"] #about     { background: rgba(255,255,255,0.7) !important; }
+[data-theme="light"] #skills    { background: rgba(237,233,254,0.6) !important; }
+[data-theme="light"] #resume    { background: rgba(255,255,255,0.7) !important; }
+[data-theme="light"] #portfolio { background: rgba(237,233,254,0.5) !important; }
+[data-theme="light"] #services  { background: rgba(255,255,255,0.7) !important; }
+[data-theme="light"] #contact   { background: rgba(237,233,254,0.5) !important; }
+
+/* ── Section titles ──────────────────────────────────────── */
+[data-theme="light"] .section-title h2 {
+  color: #0f0a2a !important;
+}
+[data-theme="light"] .section-title p {
+  color: #5b21b6 !important;
+}
+
+/* ── About ───────────────────────────────────────────────── */
+[data-theme="light"] .about img.img-fluid {
+  box-shadow: 0 20px 50px rgba(124,58,237,0.18), 0 4px 16px rgba(0,0,0,0.08) !important;
+}
+[data-theme="light"] .about img.img-fluid:hover {
+  box-shadow: 0 30px 70px rgba(124,58,237,0.28), 0 8px 24px rgba(0,0,0,0.1) !important;
+}
+[data-theme="light"] .about .content p {
+  color: #4c1d95 !important;
+}
+[data-theme="light"] .about .content ul li {
+  color: #1e1b4b !important;
+  border-bottom-color: rgba(124,58,237,0.1) !important;
+}
+[data-theme="light"] .about .content ul strong {
+  color: #0f0a2a !important;
+}
+
+/* ── Skills ──────────────────────────────────────────────── */
+[data-theme="light"] .skills .progress .skill {
+  color: #1e1b4b !important;
+}
+[data-theme="light"] .skills .progress-bar-wrap {
+  background: #ddd6fe !important;
+  border-color: rgba(124,58,237,0.1) !important;
+}
+[data-theme="light"] .skills .progress-bar {
+  box-shadow: 0 0 10px rgba(124,58,237,0.35), 0 0 4px rgba(236,72,153,0.2) !important;
+}
+
+/* ── Resume ──────────────────────────────────────────────── */
+[data-theme="light"] .resume-title {
+  color: #7c3aed !important;
+  border-bottom-color: rgba(124,58,237,0.15) !important;
+}
+[data-theme="light"] .resume .resume-item {
+  background: rgba(255,255,255,0.8) !important;
+  border-left-color: rgba(124,58,237,0.4) !important;
+  border-radius: 0 12px 12px 0;
+  box-shadow: 0 2px 12px rgba(124,58,237,0.06);
+}
+[data-theme="light"] .resume .resume-item:hover {
+  border-left-color: #7c3aed !important;
+  box-shadow: 0 4px 20px rgba(124,58,237,0.12) !important;
+}
+[data-theme="light"] .resume .resume-item h4 {
+  color: #0f0a2a !important;
+}
+[data-theme="light"] .resume .resume-item h5 {
+  background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(236,72,153,0.08)) !important;
+  color: #6d28d9 !important;
+  border-color: rgba(124,58,237,0.2) !important;
+}
+[data-theme="light"] .resume .resume-item p,
+[data-theme="light"] .resume .resume-item ul li,
+[data-theme="light"] .resume .resume-item h6 {
+  color: #5b21b6 !important;
+}
+
+/* ── Portfolio cards ─────────────────────────────────────── */
+[data-theme="light"] .portfolio .card {
+  background: #ffffff !important;
+  border-color: rgba(124,58,237,0.12) !important;
+  box-shadow: 0 4px 24px rgba(124,58,237,0.1), 0 1px 4px rgba(0,0,0,0.04) !important;
+}
+[data-theme="light"] .portfolio .card:hover {
+  box-shadow: 0 20px 50px rgba(124,58,237,0.2), 0 4px 16px rgba(0,0,0,0.06) !important;
+  border-color: rgba(124,58,237,0.3) !important;
+}
+[data-theme="light"] .portfolio .card-title {
+  color: #0f0a2a !important;
+}
+[data-theme="light"] .portfolio .card-text {
+  color: #4c1d95 !important;
+}
+
+/* ── Services ────────────────────────────────────────────── */
+[data-theme="light"] .services .service-item {
+  background: #ffffff !important;
+  border-color: rgba(124,58,237,0.1) !important;
+  box-shadow: 0 4px 20px rgba(124,58,237,0.08), 0 1px 4px rgba(0,0,0,0.04) !important;
+}
+[data-theme="light"] .services .service-item:hover {
+  box-shadow: 0 16px 40px rgba(124,58,237,0.18), 0 4px 12px rgba(0,0,0,0.06) !important;
+  border-color: rgba(124,58,237,0.25) !important;
+}
+[data-theme="light"] .services .service-item .title a {
+  color: #0f0a2a !important;
+}
+[data-theme="light"] .services .service-item .description {
+  color: #5b21b6 !important;
+}
+
+/* ── Contact ─────────────────────────────────────────────── */
+[data-theme="light"] .contact .info-wrap {
+  background: linear-gradient(135deg, #f5f3ff, #fdf2f8) !important;
+  box-shadow: 0 8px 32px rgba(124,58,237,0.1) !important;
+  border-color: rgba(124,58,237,0.12) !important;
+}
+[data-theme="light"] .contact .info-item {
+  background: rgba(255,255,255,0.9) !important;
+  border-color: rgba(124,58,237,0.1) !important;
+  box-shadow: 0 2px 10px rgba(124,58,237,0.07) !important;
+}
+[data-theme="light"] .contact .info-item:hover {
+  background: #ffffff !important;
+  box-shadow: 0 4px 20px rgba(124,58,237,0.14) !important;
+}
+[data-theme="light"] .contact .info-item h3 {
+  color: #0f0a2a !important;
+}
+[data-theme="light"] .contact .info-item p {
+  color: #5b21b6 !important;
+}
+[data-theme="light"] .contact .php-email-form {
+  background: #ffffff !important;
+  border-color: rgba(124,58,237,0.1) !important;
+  box-shadow: 0 8px 32px rgba(124,58,237,0.08) !important;
+}
+[data-theme="light"] .contact .php-email-form input[type=text],
+[data-theme="light"] .contact .php-email-form input[type=email],
+[data-theme="light"] .contact .php-email-form textarea {
+  background: #f5f3ff !important;
+  border-color: #ddd6fe !important;
+  color: #1e1b4b !important;
+}
+[data-theme="light"] .contact .php-email-form input::placeholder,
+[data-theme="light"] .contact .php-email-form textarea::placeholder {
+  color: #a78bfa !important;
+}
+
+/* ── Footer ──────────────────────────────────────────────── */
+[data-theme="light"] .footer {
+  background: linear-gradient(135deg, #1e1b4b, #3730a3) !important;
+}
+[data-theme="light"] .footer .copyright p {
+  color: rgba(255,255,255,0.6) !important;
+}
+
+/* ── Theme toggle button ─────────────────────────────────── */
+[data-theme="light"] .theme-toggle-wrap {
+  background: rgba(255,255,255,0.15);
+  border-top-color: rgba(255,255,255,0.15) !important;
+}
+[data-theme="light"] .theme-toggle-btn {
+  color: #c4b5fd !important;
+  background: rgba(255,255,255,0.08) !important;
+  border-color: rgba(255,255,255,0.2) !important;
+}
+[data-theme="light"] .theme-toggle-btn:hover {
+  background: rgba(255,255,255,0.18) !important;
+  color: #fff !important;
+}
+
+/* ── Ambient orbs — lighter in light mode ───────────────── */
+[data-theme="light"] #about::before {
+  background: radial-gradient(circle, rgba(124,58,237,0.06) 0%, transparent 70%);
+}
+[data-theme="light"] #portfolio::before {
+  background: radial-gradient(circle, rgba(236,72,153,0.05) 0%, transparent 70%);
+}
+[data-theme="light"] #services::before {
+  background: radial-gradient(circle, rgba(124,58,237,0.05) 0%, transparent 70%);
+}
