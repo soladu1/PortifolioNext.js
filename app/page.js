@@ -288,12 +288,6 @@ export default function Home() {
                     <a href="/resume" className="btn btn-primary">
                       Open Full Resume
                     </a>
-                    <a
-                      href="mailto:tegiesolomonadugna5@gmail.com?subject=Project%20Inquiry"
-                      className="btn btn-outline-primary"
-                    >
-                      Hire Me
-                    </a>
                   </div>
                 </div>
                 <h3 className="resume-title">Education</h3>

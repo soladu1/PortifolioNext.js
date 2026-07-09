@@ -2,6 +2,10 @@
 
 import { useState, useEffect } from "react";
 
+const SERVICE_ID  = "service_i6hf2e9";
+const TEMPLATE_ID = "template_fw0lojp";
+const PUBLIC_KEY  = "V5-XRxqMU9rxvwQro";
+
 export default function ContactForm() {
   const [formData, setFormData] = useState({
     name: "",
@@ -13,12 +17,11 @@ export default function ContactForm() {
   const [loading, setLoading] = useState(false);
   const [ejs, setEjs]         = useState(null);
 
-  // Load EmailJS from CDN on mount — avoids any build-time bundling issues
   useEffect(() => {
     const script = document.createElement("script");
     script.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
     script.onload = () => {
-      window.emailjs.init("V5-XRxqMU9rxvwQro");
+      window.emailjs.init(PUBLIC_KEY);
       setEjs(window.emailjs);
     };
     document.head.appendChild(script);
@@ -34,16 +37,15 @@ export default function ContactForm() {
     setStatus({ type: "", message: "" });
 
     if (!ejs) {
-      setStatus({ type: "error", message: "Email service is still loading. Please try again in a moment." });
+      setStatus({ type: "error", message: "Email service is still loading. Please try again." });
       return;
     }
 
     setLoading(true);
     try {
-      // Use the service that passed the Test It check
       const result = await ejs.send(
-        "service_i6hf2e9",
-        "template_uegcvlo",
+        SERVICE_ID,
+        TEMPLATE_ID,
         {
           name:      formData.name,
           email:     formData.email,
@@ -56,40 +58,12 @@ export default function ContactForm() {
         }
       );
 
-      console.log("Success:", result.text);
+      console.log("EmailJS success:", result.text);
       setStatus({ type: "success", message: "Your message has been sent successfully. Thank you!" });
       setFormData({ name: "", email: "", subject: "", message: "" });
 
     } catch (err) {
-      console.error("Error:", err?.status, err?.text);
-
-      // If service_i6hf2e9 still fails, automatically retry with the other known service
-      if (err?.status === 400 && err?.text?.includes("service ID not found")) {
-        try {
-          const result2 = await ejs.send(
-            "service_npvvn36",
-            "template_uegcvlo",
-            {
-              name:      formData.name,
-              email:     formData.email,
-              subject:   formData.subject,
-              message:   formData.message,
-              title:     formData.subject,
-              time:      new Date().toLocaleString(),
-              reply_to:  formData.email,
-              from_name: formData.name,
-            }
-          );
-          console.log("Retry success:", result2.text);
-          setStatus({ type: "success", message: "Your message has been sent successfully. Thank you!" });
-          setFormData({ name: "", email: "", subject: "", message: "" });
-          setLoading(false);
-          return;
-        } catch (err2) {
-          console.error("Retry error:", err2?.status, err2?.text);
-        }
-      }
-
+      console.error("EmailJS error:", err?.status, err?.text);
       setStatus({
         type: "error",
         message: `(${err?.status}) ${err?.text || "Failed to send"}. Please email me at tegiesolomonadugna5@gmail.com`,
