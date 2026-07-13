@@ -23,13 +23,29 @@ export default function Header() {
       </a>
 
       <div className="social-links text-center">
-        <a href="#" className="linkedin" title="LinkedIn">
+        <a
+          href="https://www.linkedin.com/in/solomon-adugna-45416a308/"
+          className="linkedin"
+          title="LinkedIn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <i className="bi bi-linkedin" />
         </a>
-        <a href="#" className="github" title="GitHub">
+        <a
+          href="https://github.com/soladu1"
+          className="github"
+          title="GitHub"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <i className="bi bi-github" />
         </a>
-        <a href="mailto:tegiesolomonadugna5@gmail.com" className="email" title="Email">
+        <a
+          href="mailto:tegiesolomonadugna5@gmail.com"
+          className="email"
+          title="Email"
+        >
           <i className="bi bi-envelope-fill" />
         </a>
       </div>
