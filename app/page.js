@@ -176,13 +176,13 @@ export default function Home() {
                 </div>
                 <div className="progress">
                   <span className="skill">
-                    <span>JavaScript</span> <i className="val">75%</i>
+                    <span>JavaScript</span> <i className="val">80%</i>
                   </span>
                   <div className="progress-bar-wrap">
                     <div
                       className="progress-bar"
                       role="progressbar"
-                      aria-valuenow="75"
+                      aria-valuenow="80"
                       aria-valuemin="0"
                       aria-valuemax="100"
                     />
@@ -304,7 +304,7 @@ export default function Home() {
                 <div className="resume-item">
                   <h6>
                     Creative Problem Solving | Communications | High Quality
-                    Assurance | Project Management | Team Player | Software
+                    Assurance | Project Management |  Software
                     Engineer
                   </h6>
                 </div>
@@ -414,12 +414,12 @@ export default function Home() {
                   description:
                     "Ongoing website updates, performance improvements, and feature additions as your needs grow.",
                 },
-                {
-                  title: "Consultation",
-                  icon: "bi-chat-dots",
-                  description:
-                    "Guidance on choosing the right web technology, structure, and features for your project.",
-                },
+                // {
+                //   title: "Consultation",
+                //   icon: "bi-chat-dots",
+                //   description:
+                //     "Guidance on choosing the right web technology, structure, and features for your project.",
+                // },
               ].map((service) => (
                 <div
                   key={service.title}

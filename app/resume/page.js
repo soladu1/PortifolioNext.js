@@ -6,13 +6,12 @@ export default function Resume() {
           <div className="resume-card">
             <h1>SOLOMON ADUGNA</h1>
             <p className="muted">
-              Full Stack Developer | Freelancer | Web Solution Specialist
+              Full Stack Developer | Freelancer 
             </p>
             <p>
               Passionate about building responsive, modern, and scalable web
               applications with clean code and strong user experience.
             </p>
-
             <div className="section">
               <h2>Professional Summary</h2>
               <p>
@@ -21,7 +20,6 @@ export default function Resume() {
                 startups, and businesses.
               </p>
             </div>
-
             <div className="section">
               <h2>Skills</h2>
               <ul>
@@ -30,10 +28,9 @@ export default function Resume() {
                 </li>
                 <li>Backend: Node.js, Express, REST APIs</li>
                 <li>Database: MySQL, MongoDB basics</li>
-                <li>Tools: Git, VS Code, Figma basics, WordPress</li>
+                <li>Tools: Git, VS Code, WordPress</li>
               </ul>
             </div>
-
             <div className="section">
               <h2>Experience</h2>
               <h3>Freelance Developer</h3>
@@ -52,7 +49,6 @@ export default function Resume() {
                 </li>
               </ul>
             </div>
-
             <div className="section">
               <h2>Education</h2>
               <p>
@@ -60,14 +56,12 @@ export default function Resume() {
                 University, Ethiopia (2022 - Present)
               </p>
             </div>
-
             <div className="section">
               <h2>Contact</h2>
               <p>Email: tegiesolomonadugna5@gmail.com</p>
               <p>Phone: +251 902013487</p>
               <p>Location: Addis Ababa, Ethiopia</p>
             </div>
-
             <div className="section">
               <a href="/" className="btn btn-primary">
                 Back to Portfolio
