@@ -271,17 +271,17 @@ export default function Home() {
               <div className="col-lg-6" data-aos="fade-up" data-aos-delay="100">
                 <h3 className="resume-title">Summary</h3>
                 <div className="resume-item pb-0">
-                  <h4>SOLOMON ADUGNA</h4>
+                  <h4>SOLOMON ADUGNA TEGE</h4>
                   <p>
                     <em>
-                      Motivated dynamic Web Developer and cross-platform
-                      developer with a keen focus and experience in web and
-                      mobile application development and applications layout
-                      design.
+                      Software Engineering student and Full-Stack Developer with
+                      experience in React.js, Next.js, Node.js, Express.js,
+                      PostgreSQL, and MySQL. Completed a six-month bootcamp at
+                      Evangadi Tech focused on full-stack web development.
                     </em>
                   </p>
                   <ul>
-                    <li>+251 902013487</li>
+                    <li>+251 902 013 487</li>
                     <li>tegiesolomonadugna5@gmail.com</li>
                   </ul>
                   <div className="d-flex flex-wrap gap-2 mt-3">
@@ -292,20 +292,46 @@ export default function Home() {
                 </div>
                 <h3 className="resume-title">Education</h3>
                 <div className="resume-item">
-                  <h4>Bachelor of Science in Software Engineering</h4>
-                  <h5>2022 - present</h5>
+                  <h4>B.Sc. in Software Engineering</h4>
+                  <h5>2022 – 2027 (Expected)</h5>
                   <p>
-                    <em>Adigrat University, Ethiopia</em>
+                    <em>Adigrat University, Ethiopia — Current 5th Year Student</em>
+                  </p>
+                </div>
+                <div className="resume-item">
+                  <h4>Full-Stack Web Application Development Bootcamp</h4>
+                  <h5>March 2025 – October 2025</h5>
+                  <p>
+                    <em>Evangadi Tech (6 Months)</em>
                   </p>
                 </div>
               </div>
               <div className="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                <h3 className="resume-title">CORE COMPETENCIES</h3>
+                <h3 className="resume-title">Projects &amp; Experience</h3>
+                <div className="resume-item">
+                  <h4>Remote Course Registration System</h4>
+                  <h5>Full-Stack Web Development</h5>
+                  <h6>React.js · Node.js · Express.js · PostgreSQL</h6>
+                  <ul>
+                    <li>Built a full-stack app enabling students to register for university courses online.</li>
+                    <li>Secure authentication and role-based authorization for students and admins.</li>
+                    <li>RESTful APIs with Node.js and Express.js.</li>
+                  </ul>
+                </div>
+                <div className="resume-item">
+                  <h4>Personal Portfolio Website</h4>
+                  <h5>Personal Project</h5>
+                  <h6>Next.js · React.js · Tailwind CSS</h6>
+                  <ul>
+                    <li>Designed and developed a responsive portfolio to showcase skills and projects.</li>
+                    <li>Modern, mobile-friendly UI with optimized performance.</li>
+                  </ul>
+                </div>
+                <h3 className="resume-title">Core Competencies</h3>
                 <div className="resume-item">
                   <h6>
-                    Creative Problem Solving | Communications | High Quality
-                    Assurance | Project Management |  Software
-                    Engineer
+                    Creative Problem Solving | RESTful API Design | Version Control (Git) |
+                    Responsive Design | Database Management | Team Collaboration
                   </h6>
                 </div>
               </div>

@@ -870,3 +870,128 @@ section { position: relative; overflow: clip; }
   pointer-events: none; z-index: 0;
   filter: blur(40px);
 }
+
+/*--------------------------------------------------------------
+# Resume Page — Full CV styles
+--------------------------------------------------------------*/
+.resume-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  padding: 48px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.15);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.resume-header { border-bottom: 2px solid var(--card-border); padding-bottom: 24px; }
+.resume-header h1 {
+  font-size: 32px;
+  font-weight: 900;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 4px;
+}
+.resume-role {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--accent-bright) !important;
+  margin-bottom: 12px;
+}
+.resume-contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  font-size: 13px;
+  color: var(--text-muted) !important;
+}
+.resume-contact-row a { color: var(--accent-bright); }
+
+.resume-section { margin-top: 32px; }
+.resume-section-title {
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--card-border);
+  margin-bottom: 20px !important;
+}
+
+.resume-item { margin-bottom: 24px; }
+.resume-item-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.resume-item-header h3 {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: var(--heading-color) !important;
+  margin: 0 !important;
+}
+.resume-badge {
+  background: rgba(124,58,237,0.12);
+  color: #7c3aed;
+  border: 1px solid rgba(124,58,237,0.25);
+  border-radius: 50px;
+  font-size: 11px;
+  padding: 3px 12px;
+  font-weight: 600;
+}
+.resume-org {
+  color: var(--accent-bright) !important;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px !important;
+}
+.resume-tech {
+  font-size: 13px;
+  color: var(--text-muted) !important;
+  margin-bottom: 8px !important;
+}
+.resume-item p, .resume-item li {
+  color: var(--text-muted) !important;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.resume-item ul { padding-left: 20px; }
+
+.resume-skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.resume-skill-badge {
+  background: rgba(124,58,237,0.08);
+  border: 1px solid rgba(124,58,237,0.2);
+  color: #7c3aed;
+  border-radius: 50px;
+  font-size: 13px;
+  padding: 5px 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+[data-theme="dark"] .resume-skill-badge {
+  color: #c084fc;
+  background: rgba(124,58,237,0.15);
+  border-color: rgba(124,58,237,0.3);
+}
+.resume-skill-badge:hover {
+  background: var(--accent-gradient);
+  color: #fff;
+  border-color: transparent;
+}
+
+@media (max-width: 768px) {
+  .resume-card { padding: 24px; }
+  .resume-header h1 { font-size: 24px; }
+}
